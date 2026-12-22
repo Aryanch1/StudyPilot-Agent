@@ -1,0 +1,173 @@
+StudyPilot Agent trial session (real output, offline demo mode, no Gemini key set)
+Author: Aryanmouli Cherupalli
+
+you> remember my subject is biology
+[offline demo mode] plan: Use memory
+Saved: subject is biology. Verified in memory.
+
+you> remember my session length is 45 minutes
+[offline demo mode] plan: Use memory
+Saved: session length is 45 minutes. Verified in memory.
+
+you> note about biology: Photosynthesis is the process plants use to make food from sunlight and water
+[offline demo mode] plan: Save the note with its topic, verify the count
+Note 1 saved under biology. Verified: 1 note(s) saved. Say make flashcards when you are ready.
+
+you> note about biology: Mitochondria are the organelles that produce energy inside the cell
+[offline demo mode] plan: Save the note with its topic, verify the count
+Note 2 saved under biology. Verified: 2 note(s) saved. Say make flashcards when you are ready.
+
+you> note about biology: Chlorophyll is the green pigment that absorbs light for photosynthesis
+[offline demo mode] plan: Save the note with its topic, verify the count
+Note 3 saved under biology. Verified: 3 note(s) saved. Say make flashcards when you are ready.
+
+you> note about biology: Osmosis is the movement of water across a membrane from low to high concentration
+[offline demo mode] plan: Save the note with its topic, verify the count
+Note 4 saved under biology. Verified: 4 note(s) saved. Say make flashcards when you are ready.
+
+you> make flashcards
+[offline demo mode] plan: Extract definitions and cloze terms, dedupe, verify count
+Made 4 new flashcard(s): 4 definition, 0 fill in the blank. Verified: 4 card(s) in your deck, all due for a first review.
+
+you> due cards
+[offline demo mode] plan: Use review
+4 card(s) due now of 4 total. Say review to start.
+
+you> review
+[offline demo mode] plan: Show the front only, grade on answer, schedule next review
+Reviewing 4 due card(s). Card 5 [biology]:
+What is Photosynthesis?
+Reply answer: <your answer>, or I knew it / I forgot.
+
+you> answer: the process plants use to make food from sunlight and water
+[offline demo mode] plan: Grade, apply SM-2 lite scheduling, verify due date
+Correct. Graded by keyword overlap with the card answer.
+Answer: Photosynthesis is the process plants use to make food from sunlight and water
+Scheduled: next review in 1 day(s) (ease 2.5). Verified in your deck.
+Next card 6 [biology]: What is Mitochondria?
+
+you> I forgot
+[offline demo mode] plan: Grade, apply SM-2 lite scheduling, verify due date
+Not quite. Self graded as forgotten. It will come back soon.
+Answer: Mitochondria are the organelles that produce energy inside the cell
+Scheduled: back again in 10 minutes, then the ladder restarts at 1 day (ease 2.3). Verified in your deck.
+Next card 7 [biology]: What is Chlorophyll?
+
+you> quiz me on biology
+[offline demo mode] plan: Build questions from your cards, distractors from other answers
+Quiz on biology: 4 question(s), multiple choice.
+Question 1 of 4: What is Photosynthesis?
+  A. Osmosis is the movement of water across a membrane from low to high concentration
+  B. Photosynthesis is the process plants use to make food from sunlight and water
+  C. Mitochondria are the organelles that produce energy inside the cell
+  D. Chlorophyll is the green pigment that absorbs light for photosynthesis
+Reply answer A, B, C or D (or type the answer).
+
+you> answer B
+[offline demo mode] plan: Grade the answer, advance the quiz, verify progress
+Correct. Answer: Photosynthesis is the process plants use to make food from sunlight and water
+Question 2 of 4: What is Mitochondria?
+  A. Photosynthesis is the process plants use to make food from sunlight and water
+  B. Chlorophyll is the green pigment that absorbs light for photosynthesis
+  C. Osmosis is the movement of water across a membrane from low to high concentration
+  D. Mitochondria are the organelles that produce energy inside the cell
+Reply answer A, B, C or D (or type the answer).
+
+you> answer D
+[offline demo mode] plan: Grade the answer, advance the quiz, verify progress
+Correct. Answer: Mitochondria are the organelles that produce energy inside the cell
+Question 3 of 4: What is Chlorophyll?
+  A. Mitochondria are the organelles that produce energy inside the cell
+  B. Chlorophyll is the green pigment that absorbs light for photosynthesis
+  C. Osmosis is the movement of water across a membrane from low to high concentration
+  D. Photosynthesis is the process plants use to make food from sunlight and water
+Reply answer A, B, C or D (or type the answer).
+
+you> answer B
+[offline demo mode] plan: Grade the answer, advance the quiz, verify progress
+Correct. Answer: Chlorophyll is the green pigment that absorbs light for photosynthesis
+Question 4 of 4: What is Osmosis?
+  A. Chlorophyll is the green pigment that absorbs light for photosynthesis
+  B. Photosynthesis is the process plants use to make food from sunlight and water
+  C. Mitochondria are the organelles that produce energy inside the cell
+  D. Osmosis is the movement of water across a membrane from low to high concentration
+Reply answer A, B, C or D (or type the answer).
+
+you> answer D
+[offline demo mode] plan: Grade the final answer, store the score, verify it
+Correct. Answer: Osmosis is the movement of water across a membrane from low to high concentration
+Quiz finished: 4 of 4 on biology. Verified in your scores. Say my scores any time.
+
+you> my scores
+[offline demo mode] plan: Use quiz
+Quiz scores:
+  2026-12-22: 4 of 4 on biology
+Overall: 4 of 4 correct across 1 quiz(zes).
+
+you> plan: exam in 10 days, topics algebra, biology, 60 minutes a day
+[offline demo mode] plan: Spread topics to the exam, revision days last, verify session count
+Study plan for your exam on 2027-01-01 (60 minutes a day, 10 session(s), 600 minutes total):
+  2026-12-22: algebra (60 minutes, study)
+  2026-12-23: biology (60 minutes, study)
+  2026-12-24: algebra (60 minutes, study)
+  2026-12-25: biology (60 minutes, study)
+  2026-12-26: algebra (60 minutes, study)
+  2026-12-27: biology (60 minutes, study)
+  2026-12-28: algebra (60 minutes, study)
+  2026-12-29: biology (60 minutes, study)
+  2026-12-30: Revision: algebra, biology (60 minutes, revision)
+  2026-12-31: Revision: algebra, biology (60 minutes, revision)
+Saved. Verified in your plan. Say show plan any time, briefing shows today's session.
+
+you> start focus 25 minutes on algebra
+[offline demo mode] plan: Start a timed focus session on the named topic
+Focus started: 25 minutes on algebra. Say finish focus when you are done and I will log it. Verified.
+
+you> finish focus
+[offline demo mode] plan: Log the finished session, verify today's total and streak
+Focus logged: 25 minutes on algebra. Verified: 25 focus minute(s) today, streak 1 day(s).
+
+you> summarize my notes
+[offline demo mode] plan: Rank note sentences by term frequency, cite the source notes
+Summary from your 4 note(s), top sentences by key term frequency:
+  [biology] Photosynthesis is the process plants use to make food from sunlight and water.
+  [biology] Chlorophyll is the green pigment that absorbs light for photosynthesis.
+  [biology] Osmosis is the movement of water across a membrane from low to high concentration.
+Every line above is copied from your own notes. Nothing invented.
+
+you> explain photosynthesis
+[offline demo mode] plan: Search notes and flashcards first, cite the source
+Here is what your own material says about photosynthesis:
+  From your note on biology: Photosynthesis is the process plants use to make food from sunlight and water.
+  From your note on biology: Chlorophyll is the green pigment that absorbs light for photosynthesis.
+
+you> remind me tomorrow at 9am to review flashcards
+[offline demo mode] plan: Parse the day and time, save, verify
+Reminder 11 saved: review flashcards (due 2026-12-23 at 09:00). Verified in your reminders.
+
+you> follow up on the biology chapter
+[offline demo mode] plan: Use followups
+Tracking follow up 12: the biology chapter. It stays open until you resolve it. Verified.
+
+you> delete all flashcards
+[offline demo mode] plan: Gate destructive delete behind approval
+That needs your yes first. Request 13 is in the approval inbox [high risk]. Nothing was deleted. Say approve 13 to delete every flashcard, or reject 13.
+
+you> reject 13
+[offline demo mode] plan: Use approval_inbox
+Rejected request 13. Nothing was deleted. Verified: 4 flashcard(s) and 4 note(s) still saved.
+
+you> briefing
+[offline demo mode] plan: Gather due cards, plan, reminders, follow ups, streak
+Daily study briefing
+Flashcards due now: 2 of 4 total
+Notes saved: 4
+Today's plan session: algebra (60 minutes). Exam 2027-01-01.
+Reminders due: 0
+Open follow ups: 1
+  12. the biology chapter
+Approvals waiting: 0
+Focus today: 25 minute(s). Study streak: 1 day(s).
+Last quiz: 4 of 4 on biology.
+Remembered subject: biology
+

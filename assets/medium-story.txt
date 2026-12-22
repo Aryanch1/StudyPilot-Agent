@@ -1,0 +1,25 @@
+I Built StudyPilot, a Study Assistant That Turns My Notes Into Flashcards and a Plan
+
+I build one AI agent every day. Today I built the one I wish I had in every exam week of my life. A study assistant that reads my own notes and turns them into a system I can actually follow.
+
+I add a note in plain words. Photosynthesis is the process plants use to make food from sunlight and water. I add a few more notes about mitochondria, chlorophyll and osmosis. Then I say make flashcards. StudyPilot reads the definition sentences in my notes and builds question and answer cards from them. It also blanks key terms to make fill in the blank cards. Every card comes from my own material. Nothing is invented and nothing is copied from somewhere else.
+
+Then the spaced repetition starts. I say review and StudyPilot shows me the front of the next due card only. I type my answer and it grades me by keyword overlap with the card answer. A correct card comes back in one day, then three days, then seven, then sixteen, growing as my memory grows. A forgotten card comes back in ten minutes with a lower ease score. The schedule is real, stored, and verified before StudyPilot claims anything is done.
+
+Quiz mode is my favourite part. I say quiz me on biology and StudyPilot builds multiple choice questions from my cards, with wrong options drawn from my other cards. When fewer than four cards exist, it refuses to fake multiple choice and switches to honest short answer questions instead. My scores are saved, and I can ask for my progress any time.
+
+StudyPilot also plans. I tell it my exam is in ten days, my topics are algebra and biology, and I have sixty minutes a day. It spreads the topics across the days, rotates them, and keeps the last two days for revision. Six hundred minutes of study, mapped day by day, with the total verified. Focus sessions log my minutes and build my streak. Every morning one briefing shows my due cards, the plan session for today, my reminders, my open follow ups and my streak.
+
+When I ask it to explain photosynthesis, StudyPilot searches my notes and flashcards first and cites them line by line. When I ask about something my material does not cover, it says so honestly in offline demo mode instead of inventing an explanation. Gemini governs general questions when a key is present, and the key lives only in an environment variable or on the user device. I tested it with a fake key. It fell back honestly. Honesty is a feature.
+
+Deleting everything is gated too. When I asked it to delete all flashcards, nothing was deleted. The request went to an approval inbox with a high risk label and one plain consequence line. Only my explicit approval carries it out, and stale requests expire after forty eight hours.
+
+One honest learning from today. My first trial showed the same sentence cited twice in one explanation, once from a flashcard and once from the note it came from. Small duplication like that makes an agent look careless even when the facts are right. I fixed both engines to cite each source sentence once, added tests, and ran the full trial again. Forty one Python tests and twenty JavaScript tests pass. Typecheck and lint are clean. The web export is verified.
+
+StudyPilot ships three ways. A Windows desktop exe with no install. An Android APK. An Expo mobile and web app. One agent, every screen I own.
+
+Good tools help you study harder. Great tools help you remember longer. I am building the second kind.
+
+The code is open source under the MIT license. Explore it, run it, and tell me which subject you would feed it first.
+
+https://github.com/Aryanch1/StudyPilot-Agent
